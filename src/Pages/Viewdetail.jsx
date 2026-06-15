@@ -42,7 +42,7 @@ function View() {
   };
 
   return (
-    <div className="container py-5 mt-5 ">
+    <div className="container py-5 "style={{marginTop : "190px"}}>
       <div className="card shadow-lg border-0 p-4">
         <div className="row g-4 align-items-center">
           <div className="col-md-5 text-center">
@@ -123,7 +123,7 @@ function View() {
             </div>
 
             <div className="mt-4 d-flex gap-3">
-              <button className="btn px-4"  onClick={addtocart}>
+              <button className="addtocart px-4"  onClick={addtocart}>
                 Add To Cart
               </button>
 

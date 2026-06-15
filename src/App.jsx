@@ -7,6 +7,7 @@ import Section from "./componnet/Section";
 import View from "./Pages/Viewdetail";
 import Addtocart from "./Pages/Addtocart";
 import Wishlist from "./Pages/Wishlist";
+import Footer from "./componnet/Footer";
 
 
 
@@ -24,8 +25,9 @@ const [sortOrder, setSortOrder] = useState("");
          <Route path="/View-details/:id" element={<View />} />
          <Route path="/view-cart" element={<Addtocart />} />
          <Route path="/wishlist" element={<Wishlist />} /> 
-
+        
       </Routes>
+      <Footer/>
     </BrowserRouter>
   );
 }
